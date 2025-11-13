@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./exec_hmtl.js"defer></script>
+    <title>indústria de vinho</title>
+</head>
+<body>
+    <h1>Programa para calcular custo e volume da Garrafa e do Barril</h1>
+
+    <label for="opcao">Escolha qual você vai calcular</label><br>
+    <select id="opcao">
+        <option value="Garrafa">Garrafa</option>
+        <option value="Barril">Barril</option>
+    </select>
+
+    <hr>
+    <h2>Cálculo da Garrafa</h2>
+
+    <label for="raio">Digite o raio da garrafa:</label><br>
+    <input type="text" id="raio"><br><br>
+
+    <label for="alturaCil">Digite a altura do cilíndro da garrafa:</label><br>
+    <input type="text" id="alturaCil"><br><br>
+
+    <hr>
+    <h2>Cálculo do Barril</h2>
+
+    <label for="diametroMaior">Digite o diâmetro maior do Barril</label><br>
+    <input type="text" id="diametroMaior"><br><br>
+
+    <label for="diametro">Digite o diâmetro menor do Barril</label><br>
+    <input type="text" id="diametro"><br><br>
+
+    <label for="altura">Digite a altura do Barril</label><br>
+    <input type="text" id="altura"><br><br>
+
+    <hr>
+
+    <button onclick="principal()">Calcular</button><br><br>
+    <div id="resposta"></div>
+</body>
+</html>
